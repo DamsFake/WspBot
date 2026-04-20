@@ -1,0 +1,14 @@
+services:
+  whatsapp-bot:
+    build: .
+    container_name: whatsapp-bot
+    volumes:
+      - ./:/app
+      - node_modules:/app/node_modules
+      - wwebjs_auth:/app/.wwebjs_auth
+    ports:
+      - "3000:3000"
+
+volumes:
+  node_modules:
+  wwebjs_auth:
